@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      background: #1B1A3F;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo { font-size: 22px; font-weight: 700; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li { font-weight: 500; }
+
+    .hero {
+      height: 90vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('') center/cover no-repeat;
+      background-image:url('image.png');
+      background-size:cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 { font-size: 48px; margin-bottom: 20px; }
+
+    .hero button {
+      padding: 12px 30px;
+      background: #ffcc00;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    section { padding: 60px 40px; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 32px;
+      color: #0b3d91;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #f4f4f4;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+ .contact-form {
+      max-width: 600px;
+      margin: auto;
+      background: #f4f4f4;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .contact-form button {
+      background: #1B1A3F;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: #0b3d91;
+    }
+    .stats {
+      background: #0b3d91;
+      color: white;
+      text-align: center;
+    }
+
+    .stats h2 { font-size: 40px; }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 32px; }
+      nav ul { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+<div class="logo"><img src="Screenshot 2026-02-17 130454.png"></div> 
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Admissions Open 2026</h1>
+    <p>Empowering Innovation. Building Future Leaders.</p>
+    <br>
+    <button>Apply Now</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Us</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Our Vision</h3>
+      <p>To become a leading technological university fostering innovation and research excellence.</p>
+    </div>
+    <div class="card">
+      <h3>Our Mission</h3>
+      <p>Providing quality education, practical skills, and global exposure for future professionals.</p>
+    </div>
+    <div class="card">
+      <h3>Why Choose Us?</h3>
+      <p>International collaborations, industry-focused programs, and state-of-the-art facilities.</p>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="grid">
+    <div>
+      <h2>120+</h2>
+      <p>Faculty Members</p>
+    </div>
+    <div>
+      <h2>3000+</h2>
+      <p>Students</p>
+    </div>
+    <div>
+      <h2>25+</h2>
+      <p>Programs</p>
+    </div>
+    <div>
+      <h2>15+</h2>
+      <p>Research Labs</p>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <h2 class="section-title">Our Programs</h2>
+  <div class="grid">
+    <div class="card"><h3>Computer Science</h3></div>
+    <div class="card"><h3>Artificial Intelligence</h3></div>
+    <div class="card"><h3>Electrical Engineering</h3></div>
+    <div class="card"><h3>Business Administration</h3></div>
+  </div>
+</section>
+
+<section id="research">
+  <h2 class="section-title">Research & Innovation</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>AI Research Center</h3>
+      <p>Advancing artificial intelligence for smart solutions.</p>
+    </div>
+    <div class="card">
+      <h3>Transportation Engineering</h3>
+      <p>Innovative railway and smart mobility systems research.</p>
+    </div>
+    <div class="card">
+      <h3>Industry Partnerships</h3>
+      <p>Collaborating with global institutions and industries.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  
+  <div class="contact-form">
+    <form action="#" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="text" name="subject" placeholder="Subject" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 pak-austria fachhochschule. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
